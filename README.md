@@ -1,70 +1,60 @@
-# Getting Started with Create React App
+﻿# Akord Project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Akord is a React-based administration interface for a music school or music teaching studio.
 
-## Available Scripts
+The application combines a polished home page with an interactive audio experience and separate management screens for students, teachers, courses, schedules, and payments.
 
-In the project directory, you can run:
+## Overview
 
-### `npm start`
+This repository contains a Create React App frontend with:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- A visually styled landing page and navigation UI.
+- React Router-based routing between application sections.
+- Redux Toolkit state management for students and courses.
+- API-driven views for loading school data from external backend endpoints.
+- Interactive audio playback on the home page, including keyboard instruments and drum controls.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Main Sections
 
-### `npm test`
+- `Home` — an interactive music board with instrument selection and audio controls.
+- `Students` — student management and data loading.
+- `Teachers` — teacher management.
+- `Courses` — course management with backend integration.
+- `Schedule` — schedule and timetable management.
+- `Payments` — payment management.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Key Files
 
-### `npm run build`
+- `src/App.jsx` — main layout, navigation bar, and route definitions.
+- `src/features/home/Home.js` — interactive musical home experience.
+- `src/features/students/MnagerStudents.js` — student listing and API integration.
+- `src/features/teachers/ManagerTeachers.js` — teacher management UI.
+- `src/features/curses/ManagerCurses.js` — course management view.
+- `src/features/schedule/ManagerSchedule.js` — schedule management view.
+- `src/features/payments/ManagerPayments.js` — payments view.
+- `src/app/store.js` — Redux store configuration with slices for students and courses.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Run Locally
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Install dependencies and start the development server:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm install
+npm start
+```
 
-### `npm run eject`
+Open the app in your browser:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+http://localhost:3000
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Notes
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- Some management pages rely on a backend API at `https://localhost:7273`.
+- The current `package.json` includes Create React App dependencies; additional packages may be required such as `react-router-dom`, `react-redux`, `@reduxjs/toolkit`, and `axios`.
+- This repo is mainly a frontend prototype for music-school administration and expects external API routes for data management.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Purpose
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+The Akord project is a front-end prototype for managing music school operations. It showcases navigation, Redux state handling, API-driven dashboards, and an engaging studio-themed user interface.
